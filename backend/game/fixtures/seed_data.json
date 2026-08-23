@@ -1,0 +1,138 @@
+{
+  "categories": [
+    {
+      "name": "Famous People",
+      "icon": "🧑",
+      "color": "6d28d9",
+      "base_tags": ["Real", "Person"],
+      "items": [
+        {"text": "Albert Einstein", "tags": ["Historical"]},
+        {"text": "Marie Curie", "tags": ["Historical"]},
+        {"text": "Leonardo da Vinci", "tags": ["Historical"]},
+        {"text": "Cleopatra", "tags": ["Historical"]},
+        {"text": "William Shakespeare", "tags": ["Historical"]},
+        {"text": "Nelson Mandela", "tags": ["Historical"]},
+        {"text": "Frida Kahlo", "tags": ["Historical"]},
+        {"text": "Isaac Newton", "tags": ["Historical"]},
+        {"text": "Abraham Lincoln", "tags": ["Historical"]},
+        {"text": "Amelia Earhart", "tags": ["Historical"]},
+        {"text": "Martin Luther King Jr.", "tags": ["Historical"]},
+        {"text": "Mahatma Gandhi", "tags": ["Historical"]}
+      ]
+    },
+    {
+      "name": "Movie & TV Characters",
+      "icon": "🎬",
+      "color": "db2777",
+      "base_tags": ["Fictional", "Person"],
+      "items": [
+        {"text": "Sherlock Holmes", "tags": []},
+        {"text": "Harry Potter", "tags": []},
+        {"text": "Darth Vader", "tags": []},
+        {"text": "Homer Simpson", "tags": []},
+        {"text": "Iron Man", "tags": []},
+        {"text": "Wonder Woman", "tags": []},
+        {"text": "Elsa", "tags": []},
+        {"text": "Yoda", "tags": []},
+        {"text": "James Bond", "tags": []},
+        {"text": "Shrek", "tags": []},
+        {"text": "Michael Scott", "tags": []},
+        {"text": "Walter White", "tags": []}
+      ]
+    },
+    {
+      "name": "Animals",
+      "icon": "🐾",
+      "color": "16a34a",
+      "base_tags": ["Real", "Animal", "Natural"],
+      "items": [
+        {"text": "Lion", "tags": []},
+        {"text": "Octopus", "tags": []},
+        {"text": "Penguin", "tags": []},
+        {"text": "Kangaroo", "tags": []},
+        {"text": "Elephant", "tags": []},
+        {"text": "Dolphin", "tags": []},
+        {"text": "Giraffe", "tags": []},
+        {"text": "Owl", "tags": []},
+        {"text": "Platypus", "tags": []},
+        {"text": "Chameleon", "tags": []},
+        {"text": "Sloth", "tags": []},
+        {"text": "Honeybee", "tags": []}
+      ]
+    },
+    {
+      "name": "Places",
+      "icon": "🗺️",
+      "color": "0ea5e9",
+      "base_tags": ["Real", "Place"],
+      "items": [
+        {"text": "Eiffel Tower", "tags": ["Man-made"]},
+        {"text": "Great Wall of China", "tags": ["Man-made", "Historical"]},
+        {"text": "Amazon Rainforest", "tags": ["Natural"]},
+        {"text": "Mount Everest", "tags": ["Natural"]},
+        {"text": "Grand Canyon", "tags": ["Natural"]},
+        {"text": "Sahara Desert", "tags": ["Natural"]},
+        {"text": "Times Square", "tags": ["Man-made"]},
+        {"text": "Great Barrier Reef", "tags": ["Natural"]},
+        {"text": "Machu Picchu", "tags": ["Man-made", "Historical"]},
+        {"text": "Niagara Falls", "tags": ["Natural"]},
+        {"text": "Venice", "tags": ["Man-made"]},
+        {"text": "Antarctica", "tags": ["Natural"]}
+      ]
+    },
+    {
+      "name": "Historical Events",
+      "icon": "📜",
+      "color": "b45309",
+      "base_tags": ["Real", "Historical", "Event"],
+      "items": [
+        {"text": "Moon Landing", "tags": []},
+        {"text": "Fall of the Berlin Wall", "tags": []},
+        {"text": "Invention of the Printing Press", "tags": []},
+        {"text": "Signing of the Declaration of Independence", "tags": []},
+        {"text": "World War II", "tags": []},
+        {"text": "The Renaissance", "tags": []},
+        {"text": "Discovery of Penicillin", "tags": []},
+        {"text": "The French Revolution", "tags": []},
+        {"text": "The Industrial Revolution", "tags": []},
+        {"text": "First Olympic Games", "tags": []}
+      ]
+    },
+    {
+      "name": "Jobs & Occupations",
+      "icon": "💼",
+      "color": "4338ca",
+      "base_tags": ["Real", "Job"],
+      "items": [
+        {"text": "Astronaut", "tags": []},
+        {"text": "Firefighter", "tags": []},
+        {"text": "Chef", "tags": []},
+        {"text": "Surgeon", "tags": []},
+        {"text": "Pilot", "tags": []},
+        {"text": "Detective", "tags": []},
+        {"text": "Architect", "tags": []},
+        {"text": "Teacher", "tags": []},
+        {"text": "Marine Biologist", "tags": []},
+        {"text": "Stunt Double", "tags": []}
+      ]
+    },
+    {
+      "name": "Everyday Objects",
+      "icon": "🧦",
+      "color": "64748b",
+      "base_tags": ["Real", "Object", "Man-made"],
+      "items": [
+        {"text": "Umbrella", "tags": []},
+        {"text": "Toaster", "tags": []},
+        {"text": "Smartphone", "tags": []},
+        {"text": "Backpack", "tags": []},
+        {"text": "Bicycle", "tags": []},
+        {"text": "Refrigerator", "tags": []},
+        {"text": "Guitar", "tags": []},
+        {"text": "Camera", "tags": []},
+        {"text": "Alarm Clock", "tags": []},
+        {"text": "Sunglasses", "tags": []}
+      ]
+    }
+  ]
+}

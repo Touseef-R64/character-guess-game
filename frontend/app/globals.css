@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+  :focus-visible {
+    outline: 2px solid #e8b93d;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .name-tag {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #bcade3;
+    border-radius: 10px 10px 10px 2px;
+    box-shadow: 0 8px 24px rgba(34, 29, 54, 0.08);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .name-tag::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 18px 18px 0;
+    border-color: transparent #f6f4fc transparent transparent;
+  }
+  .name-tag::after {
+    content: "";
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #bcade3;
+  }
+
+  .name-tag--current-turn {
+    border-color: #e8b93d;
+    box-shadow: 0 0 0 3px rgba(232, 185, 61, 0.35), 0 10px 26px rgba(232, 185, 61, 0.22);
+  }
+
+  .redacted-bar {
+    display: inline-block;
+    height: 0.85em;
+    min-width: 5.5rem;
+    border-radius: 3px;
+    background: repeating-linear-gradient(
+      135deg,
+      #ede9f9,
+      #ede9f9 4px,
+      #bcade3 4px,
+      #bcade3 8px
+    );
+    position: relative;
+    overflow: hidden;
+    vertical-align: middle;
+  }
+  .redacted-bar::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 30%, rgba(232, 185, 61, 0.35) 50%, transparent 70%);
+    animation: redacted-sweep 3.2s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .redacted-bar::after {
+      animation: none;
+    }
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  @keyframes redacted-sweep {
+    0% { transform: translateX(-100%); }
+    60%, 100% { transform: translateX(100%); }
+  }
+}
